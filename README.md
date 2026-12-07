@@ -48,3 +48,7 @@ to keep this README focused on usage and design:
 - Dropped messages are not counted as errors. Clerks retry until success, so latency
   includes retry time.
 - No dynamic membership and no sharding.
+
+## System Architecture
+
+![System Architecture](system_architecture_diagram.png)
